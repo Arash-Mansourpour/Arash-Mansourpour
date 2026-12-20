@@ -1,100 +1,52 @@
-<div align="center">
+<!-- console:start -->
+<p align="center"><img align="top" src="profile/out/boot.svg?v=c15d9f54" width="100%" alt="boot, SYS://ARASH-MANSOURPOUR"><a href="https://arshava.framer.ai/"><img align="top" src="profile/out/links.svg?v=87ef356c" width="100%" alt="01 links"></a><img align="top" src="profile/out/stats.svg?v=a2aae7ee" width="100%" alt="stats"><img align="top" src="profile/out/skyline.svg?v=86ec41ed" width="100%" alt="contribution skyline, one building per day"><a href="https://github.com/Arash-Mansourpour?tab=repositories"><img align="top" src="profile/out/projects.svg?v=6295314e" width="100%" alt="04 projects"></a><img align="top" src="profile/out/stack.svg?v=c5f3f211" width="100%" alt="stack"><a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Mansourpour%2C+Arash%22"><img align="top" src="profile/out/writing.svg?v=704cba04" width="100%" alt="06 publications"></a><img align="top" src="profile/out/exit.svg?v=71d86da1" width="100%" alt="exit"></p>
 
-# Arash Mansourpour
+<details><summary>Text version</summary>
 
-### AI Engineer · Persian NLP · Multi-Agent Systems
+**Arash Mansourpour**
 
-**Building practical, evidence-driven AI systems — from Persian language models to governed agent architectures.**
+- AI Lead, Kavir Motor
+- Independent AI Researcher · Persian NLP Specialist
+- Karaj, Alborz, Iran · [arshava.framer.ai](https://arshava.framer.ai/)
 
-[![Website](https://img.shields.io/badge/Website-arshava.framer.ai-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://arshava.framer.ai/)
-[![Zenodo](https://img.shields.io/badge/Zenodo-Research-1682D4?style=for-the-badge&logo=zenodo&logoColor=white)](https://zenodo.org/records/17566518)
-[![Medium](https://img.shields.io/badge/Medium-Writing-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@arashmansourpour)
+Results-oriented AI Lead and AI Research Engineer specializing in LLMs, RAG, neural architectures and Persian NLP. Leading enterprise AI initiatives at Kavir Motor and independent research through the ECI Framework.
 
-</div>
+**Links**
 
----
+- [GitHub: Arash-Mansourpour](https://github.com/Arash-Mansourpour)
+- [Website: arshava.framer.ai](https://arshava.framer.ai/)
+- [Email: arash_mansourpour@proton.me](mailto:arash_mansourpour@proton.me)
+- [Publications: Zenodo / DOI](https://zenodo.org/records/17566518)
 
-## About
+**Stats**
 
-I am an AI engineer based in **Karaj, Iran**, working across Persian natural language processing, enterprise AI assistants, neural architectures, retrieval-augmented generation, and multi-agent systems.
+- Stars across repos: 38
+- Contributions, last 365 days: 98 (active 20 of 365 days)
+- Pull requests: 0 (0 merged)
+- Streak: 2 days current, 3 longest
+- Followers: 8, forks: 7, public repos: 20, member since Nov 2024 (2y)
+- Top languages: Python (10), JavaScript (1)
 
-My engineering standard is simple: **claims must survive measurement**. A system earns trust through baselines, unseen tests, failure analysis, and independent review — not through labels.
+**Projects**
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>Persian NLP</h3>
-      <p>Normalisation, ZWNJ-aware tokenisation, embeddings, LSTM/attention models, and Persian conversational systems.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Agent Systems</h3>
-      <p>Multi-agent architectures with governance, audit trails, evaluation gates, and human control.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Applied AI</h3>
-      <p>RAG, enterprise assistants, document intelligence, reinforcement learning, and model diagnostics.</p>
-    </td>
-  </tr>
-</table>
+- [ECI-Framework](https://github.com/Arash-Mansourpour/ECI-Framework): Quantum-inspired autonomous AI framework with consciousness metrics and distributed governance. (2 stars)
+- [VortexAI-Persian](https://github.com/Arash-Mansourpour/VortexAI-Persian): Advanced Persian NLP framework: text generation, QA, sentiment analysis with self-improvement. (1 stars)
+- [LSTM-AIChatPersian](https://github.com/Arash-Mansourpour/LSTM-AIChatPersian): Persian RAG chatbot using LSTM with attention, self-supervised learning and Redis recall. (5 stars)
+- [Reinforcement-Learning_AD-Optimization](https://github.com/Arash-Mansourpour/Reinforcement-Learning_AD-Optimization): RL-based real-time advertising optimization with DQN and LLM co-agent. (2 stars)
 
-## Featured Work
+**Stack**
 
-| Project | What it explores | Status |
-|---|---|---|
-| **[ECI-Framework](https://github.com/Arash-Mansourpour/ECI-Framework)** | Governed, evidence-driven architecture for autonomous AI research | Research prototype |
-| **[VortexAI-Persian](https://github.com/Arash-Mansourpour/VortexAI-Persian)** | Persian NLP with LSTM, attention, Transformers, and tested text utilities | Research prototype |
-| **[LSTM-AIChatPersian](https://github.com/Arash-Mansourpour/LSTM-AIChatPersian)** | Persian conversational AI and retrieval-augmented generation | Research prototype |
-| **[MultiAgent-Chain-of-Expert](https://github.com/Arash-Mansourpour/MultiAgent-Chain-of-Expert)** | Dual-model expert-chain text processing | Prototype |
-| **[NeuralScope-AI](https://github.com/Arash-Mansourpour/NeuralScope-AI)** | Neural-network architecture inspection and diagnostics | Prototype |
-| **[Reinforcement-Learning_AD-Optimization](https://github.com/Arash-Mansourpour/Reinforcement-Learning_AD-Optimization)** | Reinforcement-learning experiments for advertising optimisation | Experiment |
+- languages: Python, JavaScript, SQL
+- frameworks: PyTorch, FastAPI, Streamlit, Transformers
+- ai / ml: LLMs, RAG, Deep Learning, Reinforcement Learning, Fine-Tuning, Multi-Agent
+- enterprise: DB-GPT, Enterprise AI, Database Integration, Decision Support
+- nlp: Persian NLP, Tokenization, Embeddings, BLEU, ROUGE, METEOR
 
-> Repository status is stated honestly. A prototype is called a prototype; research is not presented as a production product.
+**Publications**
 
-## Current Research Direction
+- 2025-11-01 [ECI Framework: A Scientifically Validated Architecture for Recursively Self-Propagating AI Systems](https://zenodo.org/records/17566518)
+- 2026-03-01 [ECI Framework v5.9.0 (Ecosystem Justice): Quantum-Computing & Distributed-Governance Framework](https://zenodo.org/records/22308356)
+- [All publications on Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Mansourpour%2C+Arash%22)
 
-- **Evidence-driven agent governance** — independent judging, negative controls, and regression tests for repeated failures.
-- **Persian-first language technology** — evaluation on real Persian text, including morphology, spacing, and ZWNJ behaviour.
-- **Reliable enterprise AI** — auditable retrieval, constrained automation, and measurable acceptance criteria.
-- **Learning from failure** — causal failure memory and executable lessons instead of repeated mistakes.
-
-## Engineering Principles
-
-| Principle | Practice |
-|---|---|
-| **Evidence before claims** | Baseline → experiment → unseen test → independent review |
-| **Failure is data** | Important failures become regression tests |
-| **Human control** | Automation stays auditable, reversible, and bounded |
-| **No inflated labels** | Prototype, experiment, and production are kept distinct |
-| **Quality over speed** | Tested behaviour matters more than feature count |
-
-## Technology Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-</div>
-
-**Core areas:** Python · PyTorch · Transformers · LSTM · RAG · Reinforcement Learning · FastAPI · SQL · Docker
-
-## Publications & Writing
-
-- **[ECI Framework — Zenodo record 17566518](https://zenodo.org/records/17566518)**
-- **[All Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Mansourpour%2C+Arash%22)**
-- **[Medium — @arashmansourpour](https://medium.com/@arashmansourpour)**
-
----
-
-<div align="center">
-
-**Arash Mansourpour** · Karaj, Iran  
-<sub>AI engineering with measurable evidence.</sub>
-
-</div>
+</details>
+<!-- console:end -->
