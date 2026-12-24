@@ -39,7 +39,7 @@ CW = 0.6  # JetBrains Mono advance in em
 
 UPSTREAM = []
 PROJECTS = [
-    ("ECI-Framework", "RESEARCH", "Quantum-inspired autonomous AI framework with consciousness metrics and distributed governance."),
+    ("ECI-Framework", "RESEARCH", "Independent AI-system architecture and governance research."),
     ("VortexAI-Persian", "NLP", "Advanced Persian NLP framework: text generation, QA, sentiment analysis with self-improvement."),
     ("LSTM-AIChatPersian", "NLP", "Persian RAG chatbot using LSTM with attention, self-supervised learning and Redis recall."),
     ("Reinforcement-Learning_AD-Optimization", "RESEARCH", "RL-based real-time advertising optimization with DQN and LLM co-agent."),
@@ -424,7 +424,7 @@ def boot(doc, d):
     nm = "ARASH MANSOURPOUR"
     c.add(f'<text class="glow" x="{PAD}" y="160" font-size="60" font-weight="700" fill="{ACC}" letter-spacing="1.2" filter="url(#blur)">{nm}</text>')
     c.add(f'<text x="{PAD}" y="160" font-size="60" font-weight="700" fill="{WH}" letter-spacing="1.2">{nm}</text>')
-    lines = ["AI Lead, Kavir Motor", "Independent AI Researcher · Persian NLP Specialist", "Karaj, Alborz, Iran · arshava.framer.ai"]
+    lines = ["AI Engineer", "Founder of ECI · Persian NLP & Multi-Agent Systems", "Karaj, Alborz, Iran · arshava.framer.ai"]
     for i, ln in enumerate(lines):
         y = 204 + i * 28
         c.add(f'<text x="{PAD}" y="{y}" font-size="14" fill="{ACC}">&gt;&gt;</text>')
@@ -757,9 +757,9 @@ def img_tag(it, ver):
 def text_version(d, v):
     L = []
     L.append("**Arash Mansourpour**\n")
-    L += ["- AI Lead, Kavir Motor", "- Independent AI Researcher · Persian NLP Specialist", "- Karaj, Alborz, Iran · [arshava.framer.ai](https://arshava.framer.ai/)\n"]
-    L.append("Results-oriented AI Lead and AI Research Engineer specializing in LLMs, RAG, neural architectures and Persian NLP. "
-             "Leading enterprise AI initiatives at Kavir Motor and independent research through the ECI Framework.\n")
+    L += ["- AI Engineer", "- Founder of ECI · Persian NLP & Multi-Agent Systems", "- Karaj, Alborz, Iran · [arshava.framer.ai](https://arshava.framer.ai/)\n"]
+    L.append("Evidence-driven AI engineering across enterprise data, Persian NLP, multi-agent systems, and financial operations. "
+             "Founder of ECI — Eternal Codex Infinitus.\n")
     L.append("**Links**\n")
     for k, name, handle, url in LINKS:
         L.append(f"- [{name}: {handle}]({url})")
