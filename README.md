@@ -148,3 +148,9 @@ Evidence-driven AI engineering across enterprise data, Persian NLP, multi-agent 
 
 </details>
 <!-- console:end -->
+
+## ECI Hub — join as guest or collaborator
+
+- Guest tool, challenge, benchmark and 15 good-first-issues: [ECI-Showcase](https://github.com/Arash-Mansourpour/ECI-Showcase)
+- Promotion by verifier receipts; revenue still 0, stated honestly.
+
